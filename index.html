@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jacob Zhang</title>
-<meta name="description" content="Jacob Zhang advises family-owned businesses on M&A and growth.">
+<meta name="description" content="Jacob Zhang is exploring home services, AI, and the business of data.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,500;1,6..72,600&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -92,9 +92,11 @@
   .ind h3{font-family:var(--serif);font-weight:600;font-size:clamp(1.6rem,2.4vw,2rem);line-height:1.1;color:var(--cream)}
   .ind .kicker{display:block;margin-top:10px;font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(169,191,163,.8)}
   .ind ul{list-style:none;margin-top:22px}
-  .ind li{display:flex;align-items:center;gap:16px;padding:15px 0;border-bottom:1px dashed rgba(233,216,198,.2);font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,1.5vw,1.25rem);color:var(--clay-soft)}
+  .ind li{display:flex;align-items:flex-start;gap:16px;padding:15px 0;border-bottom:1px dashed rgba(233,216,198,.2);font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,1.5vw,1.25rem);color:var(--clay-soft)}
   .ind li:last-child{border-bottom:none}
-  .ind li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--clay)}
+  .ind li strong{display:block;font-weight:600;line-height:1.3}
+  .ind li span{display:block;margin-top:4px;font-family:var(--sans);font-style:normal;font-size:.95rem;line-height:1.5;color:rgba(246,241,231,.78)}
+  .ind li::before{content:"";flex:none;margin-top:.6em;width:7px;height:7px;border-radius:50%;background:var(--clay)}
 
   /* Track Record — beige, horizontal timeline */
   #track{background:var(--cream);color:var(--ink)}
@@ -136,7 +138,7 @@
   /* Footer */
   footer{background:var(--forest-deep);color:rgba(246,241,231,.8);padding:72px 0 40px}
   footer .row{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
-  footer h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4vw,3rem);color:var(--cream);line-height:1.1}
+  footer h2{max-width:18em;text-wrap:balance;font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4vw,3rem);color:var(--cream);line-height:1.1}
   footer .mail{display:inline-block;margin-top:14px;color:var(--sage);text-decoration:none;font-size:1.05rem;border-bottom:1px solid rgba(169,191,163,.4)}
   footer .mail:hover{color:var(--cream)}
   footer .fine{margin-top:64px;padding-top:22px;border-top:1px solid rgba(255,255,255,.08);font-size:.78rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:rgba(246,241,231,.5)}
@@ -179,7 +181,7 @@
     <a class="mark" href="#top">J. Zhang</a>
     <ul>
       <li><a href="#story">About Me</a></li>
-      <li><a href="#track">Track Record</a></li>
+      <li><a href="#track">Path So Far</a></li>
       <li><a href="#writing">Writing</a></li>
     </ul>
   </div>
@@ -192,7 +194,7 @@
     <div class="wrap">
       <div class="inner">
         <h1 class="rise d1">Jacob<br>Zhang</h1>
-        <p class="rise d2">I advise family-owned businesses on M&amp;A and growth</p>
+        <p class="rise d2">Exploring where Main Street meets AI.</p>
         <a class="btn btn-light rise d3" href="mailto:jacobzhang25@gmail.com">Reach out <span class="arr">→</span></a>
       </div>
     </div>
@@ -206,20 +208,18 @@
       <div class="eyebrow big reveal">About Me</div>
       <div class="grid">
       <div class="reveal">
-        <h2 class="lead">I help your business thrive so we can serve your community how you know best.</h2>
-        <p class="body">I cut my teeth doing investment banking on Wall Street but got tired of pushing papers and never seeing the people that my work impacted. I'm a big believer that culture eats strategy for breakfast. Now, I help small business owners like yourself make sure that you're creating the best outcome for your employees and your customers.</p>
+        <h2 class="lead">I'm figuring it out, and I'm doing it in public.</h2>
+        <p class="body">I'm an investment banker by day. The conversations that stick with me are with people who own and run things: how they built it, what keeps them up at night, what they'd do differently. Now AI is changing what their work is worth, and I want to be close to it. I don't have one neat answer for what's next. I have three paths I'm exploring, and I'd rather test them than theorize.</p>
       </div>
       <div class="reveal">
-        <aside class="ind" aria-label="Industries covered">
-          <span class="tab">focus</span>
-          <h3>Industries Covered</h3>
-          <span class="kicker">Where I spend my time</span>
+        <aside class="ind" aria-label="Paths I'm exploring">
+          <span class="tab">in progress</span>
+          <h3>Paths I'm Exploring</h3>
+          <span class="kicker">Three bets, one thread</span>
           <ul>
-            <li>HVAC</li>
-            <li>Construction</li>
-            <li>Plumbing</li>
-            <li>Restoration &amp; Mitigation</li>
-            <li>Professional Services</li>
+            <li><div><strong>Business data, sell-side</strong><span>Companies sit on data that AI labs may want. Who represents the seller?</span></div></li>
+            <li><div><strong>Home services</strong><span>HVAC, plumbing, restoration. AI can't fix a burst pipe. What makes these businesses great?</span></div></li>
+            <li><div><strong>The AI ecosystem</strong><span>Who's building, who's buying, and what's worth learning now?</span></div></li>
           </ul>
         </aside>
       </div>
@@ -229,27 +229,27 @@
 
   <section class="band" id="track">
     <div class="wrap">
-      <div class="eyebrow reveal">Track Record</div>
+      <div class="eyebrow reveal">The Path So Far</div>
       <ol class="timeline reveal">
         <li class="tl">
           <span class="dot"></span><span class="year">2023</span>
           <div class="box">
             <h3>Smile and dial</h3>
-            <p>Junior year at NYU, I get on the phone with dozens of business owners and operators to understand how they ran their business and what makes a great one.</p>
+            <p>Junior year at NYU, I got on the phone with dozens of owners and operators to learn how they run their businesses. I've been hooked on those conversations since.</p>
           </div>
         </li>
         <li class="tl">
           <span class="dot"></span><span class="year">2025</span>
           <div class="box">
             <h3>Into the fray</h3>
-            <p>Worked at a restoration &amp; mitigation roll-up and learned how deals get done.</p>
+            <p>Worked on acquisitions at a restoration &amp; mitigation roll-up. My first real look inside home services.</p>
           </div>
         </li>
         <li class="tl now">
           <span class="dot"></span><span class="year">Now</span>
           <div class="box">
             <h3>Grinding it out</h3>
-            <p>In investment banking for large cap corporates and learning what world-class looks like. Also learned how to build a nifty Excel and make pretty slides.</p>
+            <p>Investment banking in power &amp; energy: learning how to run a sale process, and how to build a nifty Excel. Exploring what's next on nights and weekends.</p>
           </div>
         </li>
       </ol>
@@ -260,7 +260,7 @@
     <div class="wrap">
       <div class="reveal">
         <div class="eyebrow">Writing</div>
-        <div class="sub">Developing situational awareness of our times</div>
+        <div class="sub">Notes from the exploring: what I'm learning, and where I'm wrong</div>
       </div>
       <div class="cards reveal">
         <a class="card" href="https://jacobzhang.substack.com/p/hello-world" target="_blank" rel="noopener" data-substack>
@@ -280,12 +280,12 @@
   <div class="wrap">
     <div class="row">
       <div>
-        <h2>Let's talk about what's next<br>for your business.</h2>
+        <h2>Own a business, build in AI, or figuring it out too? Let's talk.</h2>
         <a class="mail" href="mailto:jacobzhang25@gmail.com">jacobzhang25@gmail.com</a>
       </div>
       <a class="btn btn-light" href="mailto:jacobzhang25@gmail.com">Reach out <span class="arr">→</span></a>
     </div>
-    <div class="fine"><span>© <span id="yr"></span> Jacob Zhang</span><span>Stewardship · Growth · Trust</span></div>
+    <div class="fine"><span>© <span id="yr"></span> Jacob Zhang</span><span>Curiosity · Grit · Good people</span></div>
   </div>
 </footer>
 
